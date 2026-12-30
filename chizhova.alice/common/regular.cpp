@@ -1,8 +1,7 @@
-#include "shapes/regular.hpp"
+#include "regular.hpp"
 #include <algorithm>
 #include <cmath>
 #include <stdexcept>
-#include "shape-common.hpp"
 
 chizhova::Regular::Regular(const point_t& center, double vertex_count, double radius):
   center_(center),
